@@ -13,6 +13,7 @@ dependencies = [
 
 [project.scripts]
 vaydeer-flash = "vaydeer_keypad.cli:main"
+vaydeer-config = "vaydeer_keypad.config_editor:main"
 vaydeer-key-test = "vaydeer_keypad.key_tester:main"
 
 [project.optional-dependencies]

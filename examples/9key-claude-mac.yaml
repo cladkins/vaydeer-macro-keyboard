@@ -1,0 +1,37 @@
+# Starter layout for driving Claude Desktop on macOS.
+#
+# The keypad stores Windows-style key codes; macOS receives WIN as the
+# Command key and ALT as Option. Adjust the shortcuts to match your
+# Claude Desktop settings (some, like the global launcher, are configurable
+# in Claude Desktop itself).
+key_count: 9
+layer:
+  name: Claude Mac
+  keys:
+    1:
+      name: New Chat          # Cmd+N
+      keys: WIN+N
+    2:
+      name: Show Claude       # set Claude's global shortcut to Option+Space
+      keys: ALT+SPACE
+    3:
+      name: Settings          # Cmd+,
+      keys: WIN+,
+    4:
+      name: Copy              # Cmd+C
+      keys: WIN+C
+    5:
+      name: Paste             # Cmd+V
+      keys: WIN+V
+    6:
+      name: Select All        # Cmd+A
+      keys: WIN+A
+    7:
+      name: Send
+      keys: ENTER
+    8:
+      name: New Line
+      keys: SHIFT+ENTER
+    9:
+      name: Escape
+      keys: ESC
