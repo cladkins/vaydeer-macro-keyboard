@@ -62,6 +62,33 @@ layer:
     9: SPACE
 ```
 
+## Config Editor UI
+
+A small cross-platform GUI for building configs without writing YAML by hand:
+
+```powershell
+uv run vaydeer-config
+```
+
+The editor shows a grid matching the keypad layout (1, 4, 6, or 9 keys). For
+each key you can type a display name and a key assignment (`CTRL+C`, `F13`,
+`WIN+N`, ...), or click **Capture** and press the shortcut on your keyboard.
+From there you can:
+
+* **Save...** / **Load...** the layout as YAML (compatible with `vaydeer-flash flash`)
+* **Preview** the generated YAML
+* **Dry Run** to build the protocol frames without touching the device
+* **Flash** the layout straight to the connected keypad
+
+This makes it easy to keep one config per application — for example a layout
+for Claude Desktop, one for your editor, and one for media control — and flash
+whichever one you need.
+
+macOS note: the keypad stores Windows-style key codes, so use `WIN` for the
+Command key and `ALT` for Option. See
+[`examples/9key-claude-mac.yaml`](examples/9key-claude-mac.yaml) for a
+Claude Desktop starter layout.
+
 ## Firmware Flashing
 
 Factory firmware metadata is published by Vaydeer at:
